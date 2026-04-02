@@ -1,1 +1,1 @@
-CI/CD pipelines triggers
+CI/CD pipelines triggers yolo
